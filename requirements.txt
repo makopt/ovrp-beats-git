@@ -1,0 +1,12 @@
+# Versions used for every experiment of the paper (Python 3.13.7, macOS, Apple M1 Pro).
+numpy==2.3.3
+scipy==1.16.2
+scikit-learn==1.7.2
+matplotlib==3.10.6
+networkx==2.8.8
+joblib==1.5.2
+pandas==2.3.3        # src/exact (result export of the exact models)
+openpyxl==3.1.5      # src/exact (result export of the exact models)
+# Gurobi 13.0.1, used by the exact models, the set-partitioning step of BEATS and HILS-RVRP.
+# A licence is needed. Free academic licences are available from Gurobi.
+gurobipy==13.0.1

@@ -1,0 +1,281 @@
+{
+  "description": "Variants of the Tabu Search run with scripts/run_benchmark.py (instances 01-24) and scripts/run_new_instances.py (new instances). Each variant is TS-ML (src/tabu_search/tabu_improved.py) plus options of src/tabu_search/guided_search.py: granular candidate lists (candidates knn, knn_k, rho), removal weighted by detour cost (removal worst), the UCB1 bandit diversification (div_bandit, ucb_c), set partitioning over the route pool (sp_recombine, sp_time), corrected learned openings (learned_types, both_openings), iteration limits (params) and run settings (settings). BEATS = K8-x2-noML-UCB-SP. G-none attaches the guided class with no option and reproduces TS-ML.",
+  "rho": 0.9,
+  "knn_k": 10,
+  "variants": {
+    "G-none": {
+      "label": "Guided class without guidance (must equal TS-ML)"
+    },
+    "A-knn": {
+      "label": "Candidate lists of the 10 nearest customers",
+      "candidates": "knn"
+    },
+    "B-worst": {
+      "label": "Removal weighted by the detour cost of each customer",
+      "removal": "worst"
+    },
+    "A-knn-5": {
+      "label": "Candidate lists of the 5 nearest customers",
+      "candidates": "knn",
+      "knn_k": 5
+    },
+    "A-knn-8": {
+      "label": "Candidate lists of the 8 nearest customers",
+      "candidates": "knn",
+      "knn_k": 8
+    },
+    "A-knn-15": {
+      "label": "Candidate lists of the 15 nearest customers",
+      "candidates": "knn",
+      "knn_k": 15
+    },
+    "A-knn-20": {
+      "label": "Candidate lists of the 20 nearest customers",
+      "candidates": "knn",
+      "knn_k": 20
+    },
+    "A-knn-10-rho1": {
+      "label": "Candidate lists of the 10 nearest customers, always used",
+      "candidates": "knn",
+      "rho": 1.0
+    },
+    "K8-x2": {
+      "label": "8 nearest lists, twice the iteration budget (3000, stop after 1000 without improvement)",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-adapt": {
+      "label": "K8-x2 with online adaptive operator weights (default settings of the code)",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "adaptive": true
+    },
+    "K8-x2-noElastic": {
+      "label": "Ablation of K8-x2: elastic moves off",
+      "settings": {
+        "elastic_vehicle_moves": false
+      },
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-noML": {
+      "label": "Ablation of K8-x2: savings opening only (no learned partition)",
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      },
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-noML-noElastic": {
+      "label": "Ablation of K8-x2: savings opening only, elastic moves off",
+      "settings": {
+        "init_strategy": "auto-nolearn",
+        "elastic_vehicle_moves": false
+      },
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-LT": {
+      "label": "Option (b): K8-x2 with learned openings built for every vehicle type",
+      "learned_types": true,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-LB": {
+      "label": "Option (b): K8-x2 searching from the savings and the learned opening, half budget each",
+      "both_openings": true,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      }
+    },
+    "K8-x2-noML-adapt": {
+      "label": "K8-x2-noML with online adaptive operator weights (default settings of the code)",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      },
+      "adaptive": true
+    },
+    "K8-x2-noML-SP": {
+      "label": "Item 1: K8-x2-noML with set partitioning over the route pool (Gurobi, 1 thread, 30 s)",
+      "sp_recombine": true,
+      "sp_time": 30.0,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      }
+    },
+    "K8-x2-noML-UCB": {
+      "label": "Item 2: K8-x2-noML with UCB1 choice of the diversification (c = 0.5)",
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      }
+    },
+    "K8-x2-noML-RND": {
+      "label": "Item 2 control: K8-x2-noML with uniform random choice of the diversification",
+      "div_bandit": "random",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      }
+    },
+    "K8-x2-noML-UCB-SP": {
+      "label": "Items 1+2: K8-x2-noML with UCB diversification and set partitioning over the route pool",
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "sp_recombine": true,
+      "sp_time": 30.0,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      }
+    },
+    "BEATS": {
+      "label": "BEATS (final method, = K8-x2-noML-UCB-SP)",
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "sp_recombine": true,
+      "sp_time": 30.0,
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      }
+    },
+    "BEATS-noSP": {
+      "label": "BEATS without set partitioning (= K8-x2-noML-UCB)",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      },
+      "div_bandit": "ucb",
+      "ucb_c": 0.5
+    },
+    "BEATS-noUCB": {
+      "label": "BEATS with the cyclic diversification of TS-ML (= K8-x2-noML-SP)",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      },
+      "sp_recombine": true,
+      "sp_time": 30.0
+    },
+    "BEATS-noElastic": {
+      "label": "BEATS without elastic fleet moves",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn",
+        "elastic_vehicle_moves": false
+      },
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "sp_recombine": true,
+      "sp_time": 30.0
+    },
+    "BEATS-noLists": {
+      "label": "BEATS without granular candidate lists",
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto-nolearn"
+      },
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "sp_recombine": true,
+      "sp_time": 30.0
+    },
+    "BEATS-learned": {
+      "label": "BEATS with the learned depot partition openings of TS-ML",
+      "candidates": "knn",
+      "knn_k": 8,
+      "params": {
+        "max_iterations": 3000,
+        "max_iter_no_improve": 1000
+      },
+      "settings": {
+        "init_strategy": "auto"
+      },
+      "div_bandit": "ucb",
+      "ucb_c": 0.5,
+      "sp_recombine": true,
+      "sp_time": 30.0
+    }
+  },
+  "note_auto_nolearn": "7 November 2026: the K8-x2-noML* variants used init_strategy \"savings\", which also turned off the multi-start opening of TS-ML below 50 customers. They now use \"auto-nolearn\" (multi-start below 50, savings from 50, no learned partition). Runs on instances with 50 customers or more are unchanged by this; runs below 50 were redone."
+}

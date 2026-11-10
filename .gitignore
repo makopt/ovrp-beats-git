@@ -1,0 +1,12 @@
+# run records unpacked from results/archives (scripts/unpack_results.sh)
+results/runs/
+# outputs rebuilt by the scripts
+results/paper/
+results/validation/
+results/tables/
+results/figures/
+results/environment/
+results/logs/
+__pycache__/
+*.pyc
+.DS_Store

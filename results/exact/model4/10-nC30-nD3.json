@@ -1,0 +1,1670 @@
+{
+ "instance": "10-nC30-nD3",
+ "model": "model4",
+ "started_utc": "2026-11-03T11:11:48+00:00",
+ "status": "OPTIMAL",
+ "objective": 769.203058,
+ "best_bound": 769.203058,
+ "gap_pct": 0.0,
+ "gurobi_runtime_s": 323.282,
+ "process_wall_s": 323.665,
+ "process_cpu_s": 1095.253,
+ "n_routes": 5,
+ "settings": {
+  "time_limit_s": 3600,
+  "mip_gap": 0.0001,
+  "node_file_start_gb": 0.5,
+  "threads": 4,
+  "soft_memory_limit_gb": 6.5,
+  "ran_alone": false
+ },
+ "log_stats": {
+  "gurobi_version": "13.0.1",
+  "rows": 30437,
+  "columns": 22275,
+  "nonzeros": 242025,
+  "continuous_vars": 5445,
+  "integer_vars": 16830,
+  "binary_vars": 16830,
+  "presolved_rows": 20042,
+  "presolved_columns": 19215,
+  "presolved_nonzeros": 248299,
+  "root_relaxation": 760.1452,
+  "nodes_explored": 13413,
+  "simplex_iterations": 2843739,
+  "threads_used": 4
+ },
+ "routes": [
+  {
+   "depot": 0,
+   "vehicle_type": 2,
+   "customers": [
+    7,
+    18,
+    27,
+    10,
+    28
+   ],
+   "demand": 100.0,
+   "distance": 33.62936,
+   "cost": 133.62936
+  },
+  {
+   "depot": 0,
+   "vehicle_type": 4,
+   "customers": [
+    9,
+    4,
+    30,
+    21,
+    11,
+    29,
+    31
+   ],
+   "demand": 140.0,
+   "distance": 48.190741,
+   "cost": 177.828889
+  },
+  {
+   "depot": 0,
+   "vehicle_type": 4,
+   "customers": [
+    16,
+    22,
+    20,
+    13,
+    19,
+    15,
+    32
+   ],
+   "demand": 140.0,
+   "distance": 43.756788,
+   "cost": 172.508145
+  },
+  {
+   "depot": 0,
+   "vehicle_type": 4,
+   "customers": [
+    17,
+    3,
+    25,
+    6,
+    26,
+    23,
+    24
+   ],
+   "demand": 140.0,
+   "distance": 40.053166,
+   "cost": 168.063799
+  },
+  {
+   "depot": 1,
+   "vehicle_type": 1,
+   "customers": [
+    12,
+    8,
+    5,
+    14
+   ],
+   "demand": 80.0,
+   "distance": 30.192072,
+   "cost": 117.172865
+  }
+ ],
+ "progress": [
+  {
+   "time_s": 3.932,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 3446.7177,
+   "bound": 0.0
+  },
+  {
+   "time_s": 3.953,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 2769.1771,
+   "bound": 0.0
+  },
+  {
+   "time_s": 3.97,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 2309.6193,
+   "bound": 0.0
+  },
+  {
+   "time_s": 10.544,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 1053.0376,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 10.593,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 1043.6853,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 10.69,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 977.961,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 10.697,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 976.772,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 11.267,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 971.0442,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 11.842,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 953.5349,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 11.989,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 841.2295,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 12.626,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 832.021,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 12.99,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 805.9597,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 15.617,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 781.3296,
+   "bound": 760.1452
+  },
+  {
+   "time_s": 16.719,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 781.3296,
+   "bound": 760.3473
+  },
+  {
+   "time_s": 17.785,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 760.5447
+  },
+  {
+   "time_s": 21.48,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 760.6497
+  },
+  {
+   "time_s": 27.973,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 760.9658
+  },
+  {
+   "time_s": 28.54,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 760.9904
+  },
+  {
+   "time_s": 29.16,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.0589
+  },
+  {
+   "time_s": 29.89,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.1535
+  },
+  {
+   "time_s": 30.174,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.1687
+  },
+  {
+   "time_s": 30.734,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.1925
+  },
+  {
+   "time_s": 31.066,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.1941
+  },
+  {
+   "time_s": 31.211,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 780.7583,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 42.439,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 779.9283,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 45.201,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 778.3691,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 46.112,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 777.2441,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 46.224,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 776.1867,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 58.399,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 774.3786,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 64.767,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 74.493,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.2031
+  },
+  {
+   "time_s": 76.859,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.3258
+  },
+  {
+   "time_s": 76.939,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.3461
+  },
+  {
+   "time_s": 77.351,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.3483
+  },
+  {
+   "time_s": 77.532,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.4037
+  },
+  {
+   "time_s": 77.567,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.4055
+  },
+  {
+   "time_s": 77.94,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.4172
+  },
+  {
+   "time_s": 78.722,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.4184
+  },
+  {
+   "time_s": 79.549,
+   "event": "MIPNODE",
+   "nodes": 0,
+   "incumbent": 772.6976,
+   "bound": 761.5242
+  },
+  {
+   "time_s": 79.948,
+   "event": "MIPNODE",
+   "nodes": 3,
+   "incumbent": 772.6976,
+   "bound": 761.6129
+  },
+  {
+   "time_s": 79.949,
+   "event": "MIPNODE",
+   "nodes": 6,
+   "incumbent": 772.6976,
+   "bound": 761.6625
+  },
+  {
+   "time_s": 85.237,
+   "event": "MIPNODE",
+   "nodes": 99,
+   "incumbent": 772.6976,
+   "bound": 761.6625
+  },
+  {
+   "time_s": 89.583,
+   "event": "MIPNODE",
+   "nodes": 204,
+   "incumbent": 772.6976,
+   "bound": 761.7595
+  },
+  {
+   "time_s": 91.923,
+   "event": "MIPNODE",
+   "nodes": 291,
+   "incumbent": 772.6976,
+   "bound": 761.7606
+  },
+  {
+   "time_s": 92.81,
+   "event": "MIPNODE",
+   "nodes": 328,
+   "incumbent": 772.6976,
+   "bound": 761.8166
+  },
+  {
+   "time_s": 95.53,
+   "event": "MIPNODE",
+   "nodes": 488,
+   "incumbent": 772.6976,
+   "bound": 761.8624
+  },
+  {
+   "time_s": 97.341,
+   "event": "MIPNODE",
+   "nodes": 528,
+   "incumbent": 772.6976,
+   "bound": 761.8747
+  },
+  {
+   "time_s": 97.341,
+   "event": "MIPNODE",
+   "nodes": 556,
+   "incumbent": 772.6976,
+   "bound": 761.9614
+  },
+  {
+   "time_s": 98.593,
+   "event": "MIPNODE",
+   "nodes": 616,
+   "incumbent": 772.6976,
+   "bound": 762.0396
+  },
+  {
+   "time_s": 103.689,
+   "event": "MIPNODE",
+   "nodes": 912,
+   "incumbent": 772.6976,
+   "bound": 762.0396
+  },
+  {
+   "time_s": 104.516,
+   "event": "MIPNODE",
+   "nodes": 951,
+   "incumbent": 772.6976,
+   "bound": 762.2632
+  },
+  {
+   "time_s": 104.516,
+   "event": "MIPNODE",
+   "nodes": 966,
+   "incumbent": 772.6976,
+   "bound": 762.2864
+  },
+  {
+   "time_s": 104.516,
+   "event": "MIPNODE",
+   "nodes": 983,
+   "incumbent": 772.6976,
+   "bound": 762.2896
+  },
+  {
+   "time_s": 107.981,
+   "event": "MIPNODE",
+   "nodes": 1162,
+   "incumbent": 772.6976,
+   "bound": 762.4265
+  },
+  {
+   "time_s": 107.981,
+   "event": "MIPNODE",
+   "nodes": 1170,
+   "incumbent": 772.6976,
+   "bound": 762.476
+  },
+  {
+   "time_s": 109.039,
+   "event": "MIPNODE",
+   "nodes": 1188,
+   "incumbent": 772.6976,
+   "bound": 762.5069
+  },
+  {
+   "time_s": 109.039,
+   "event": "MIPNODE",
+   "nodes": 1207,
+   "incumbent": 772.6976,
+   "bound": 762.5117
+  },
+  {
+   "time_s": 110.976,
+   "event": "MIPNODE",
+   "nodes": 1289,
+   "incumbent": 772.6976,
+   "bound": 762.593
+  },
+  {
+   "time_s": 118.24,
+   "event": "MIPNODE",
+   "nodes": 1380,
+   "incumbent": 772.6976,
+   "bound": 762.593
+  },
+  {
+   "time_s": 123.853,
+   "event": "MIPNODE",
+   "nodes": 1397,
+   "incumbent": 772.6976,
+   "bound": 762.593
+  },
+  {
+   "time_s": 129.101,
+   "event": "MIPNODE",
+   "nodes": 1409,
+   "incumbent": 772.6976,
+   "bound": 762.593
+  },
+  {
+   "time_s": 133.244,
+   "event": "MIPNODE",
+   "nodes": 1418,
+   "incumbent": 772.6976,
+   "bound": 762.6451
+  },
+  {
+   "time_s": 133.333,
+   "event": "MIPNODE",
+   "nodes": 1419,
+   "incumbent": 772.6976,
+   "bound": 762.6524
+  },
+  {
+   "time_s": 133.391,
+   "event": "MIPNODE",
+   "nodes": 1420,
+   "incumbent": 772.6976,
+   "bound": 762.6552
+  },
+  {
+   "time_s": 134.564,
+   "event": "MIPNODE",
+   "nodes": 1421,
+   "incumbent": 772.6976,
+   "bound": 762.6555
+  },
+  {
+   "time_s": 134.843,
+   "event": "MIPNODE",
+   "nodes": 1422,
+   "incumbent": 772.6976,
+   "bound": 762.6955
+  },
+  {
+   "time_s": 135.024,
+   "event": "MIPNODE",
+   "nodes": 1424,
+   "incumbent": 772.6976,
+   "bound": 762.699
+  },
+  {
+   "time_s": 135.98,
+   "event": "MIPNODE",
+   "nodes": 1426,
+   "incumbent": 772.6976,
+   "bound": 762.7376
+  },
+  {
+   "time_s": 137.491,
+   "event": "MIPNODE",
+   "nodes": 1429,
+   "incumbent": 772.6976,
+   "bound": 762.767
+  },
+  {
+   "time_s": 138.645,
+   "event": "MIPNODE",
+   "nodes": 1432,
+   "incumbent": 772.6976,
+   "bound": 762.7758
+  },
+  {
+   "time_s": 143.776,
+   "event": "MIPNODE",
+   "nodes": 1434,
+   "incumbent": 772.6976,
+   "bound": 762.7855
+  },
+  {
+   "time_s": 144.909,
+   "event": "MIPNODE",
+   "nodes": 1440,
+   "incumbent": 772.6976,
+   "bound": 762.8924
+  },
+  {
+   "time_s": 150.085,
+   "event": "MIPNODE",
+   "nodes": 1475,
+   "incumbent": 772.6976,
+   "bound": 762.8924
+  },
+  {
+   "time_s": 153.88,
+   "event": "NEW_SOLUTION",
+   "nodes": 1520,
+   "incumbent": 770.8764,
+   "bound": 762.8924
+  },
+  {
+   "time_s": 156.988,
+   "event": "MIPNODE",
+   "nodes": 1592,
+   "incumbent": 770.8764,
+   "bound": 763.0067
+  },
+  {
+   "time_s": 156.988,
+   "event": "MIPNODE",
+   "nodes": 1594,
+   "incumbent": 770.8764,
+   "bound": 763.0101
+  },
+  {
+   "time_s": 157.471,
+   "event": "MIPNODE",
+   "nodes": 1602,
+   "incumbent": 770.8764,
+   "bound": 763.2407
+  },
+  {
+   "time_s": 158.037,
+   "event": "MIPNODE",
+   "nodes": 1613,
+   "incumbent": 770.8764,
+   "bound": 763.259
+  },
+  {
+   "time_s": 161.308,
+   "event": "MIPNODE",
+   "nodes": 1665,
+   "incumbent": 770.8764,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 164.311,
+   "event": "NEW_SOLUTION",
+   "nodes": 1747,
+   "incumbent": 769.2031,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 170.962,
+   "event": "MIPNODE",
+   "nodes": 1750,
+   "incumbent": 769.2031,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 177.814,
+   "event": "MIPNODE",
+   "nodes": 1770,
+   "incumbent": 769.2031,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 183.257,
+   "event": "MIPNODE",
+   "nodes": 1837,
+   "incumbent": 769.2031,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 188.43,
+   "event": "MIPNODE",
+   "nodes": 1951,
+   "incumbent": 769.2031,
+   "bound": 763.3226
+  },
+  {
+   "time_s": 188.43,
+   "event": "MIPNODE",
+   "nodes": 1965,
+   "incumbent": 769.2031,
+   "bound": 763.3795
+  },
+  {
+   "time_s": 188.983,
+   "event": "MIPNODE",
+   "nodes": 1972,
+   "incumbent": 769.2031,
+   "bound": 763.546
+  },
+  {
+   "time_s": 190.463,
+   "event": "MIPNODE",
+   "nodes": 2000,
+   "incumbent": 769.2031,
+   "bound": 763.5891
+  },
+  {
+   "time_s": 192.218,
+   "event": "MIPNODE",
+   "nodes": 2040,
+   "incumbent": 769.2031,
+   "bound": 763.6219
+  },
+  {
+   "time_s": 194.207,
+   "event": "MIPNODE",
+   "nodes": 2079,
+   "incumbent": 769.2031,
+   "bound": 763.6717
+  },
+  {
+   "time_s": 196.365,
+   "event": "MIPNODE",
+   "nodes": 2138,
+   "incumbent": 769.2031,
+   "bound": 763.6913
+  },
+  {
+   "time_s": 197.121,
+   "event": "MIPNODE",
+   "nodes": 2155,
+   "incumbent": 769.2031,
+   "bound": 763.725
+  },
+  {
+   "time_s": 197.122,
+   "event": "MIPNODE",
+   "nodes": 2166,
+   "incumbent": 769.2031,
+   "bound": 763.7252
+  },
+  {
+   "time_s": 198.625,
+   "event": "MIPNODE",
+   "nodes": 2194,
+   "incumbent": 769.2031,
+   "bound": 763.7694
+  },
+  {
+   "time_s": 199.36,
+   "event": "MIPNODE",
+   "nodes": 2226,
+   "incumbent": 769.2031,
+   "bound": 763.7752
+  },
+  {
+   "time_s": 199.36,
+   "event": "MIPNODE",
+   "nodes": 2231,
+   "incumbent": 769.2031,
+   "bound": 763.8365
+  },
+  {
+   "time_s": 200.238,
+   "event": "MIPNODE",
+   "nodes": 2240,
+   "incumbent": 769.2031,
+   "bound": 763.8787
+  },
+  {
+   "time_s": 202.231,
+   "event": "MIPNODE",
+   "nodes": 2280,
+   "incumbent": 769.2031,
+   "bound": 763.9044
+  },
+  {
+   "time_s": 203.115,
+   "event": "MIPNODE",
+   "nodes": 2291,
+   "incumbent": 769.2031,
+   "bound": 763.9168
+  },
+  {
+   "time_s": 205.987,
+   "event": "MIPNODE",
+   "nodes": 2378,
+   "incumbent": 769.2031,
+   "bound": 763.9933
+  },
+  {
+   "time_s": 208.0,
+   "event": "MIPNODE",
+   "nodes": 2440,
+   "incumbent": 769.2031,
+   "bound": 764.0228
+  },
+  {
+   "time_s": 208.0,
+   "event": "MIPNODE",
+   "nodes": 2446,
+   "incumbent": 769.2031,
+   "bound": 764.0418
+  },
+  {
+   "time_s": 209.15,
+   "event": "MIPNODE",
+   "nodes": 2482,
+   "incumbent": 769.2031,
+   "bound": 764.0423
+  },
+  {
+   "time_s": 209.15,
+   "event": "MIPNODE",
+   "nodes": 2491,
+   "incumbent": 769.2031,
+   "bound": 764.0476
+  },
+  {
+   "time_s": 209.15,
+   "event": "MIPNODE",
+   "nodes": 2503,
+   "incumbent": 769.2031,
+   "bound": 764.0605
+  },
+  {
+   "time_s": 211.719,
+   "event": "MIPNODE",
+   "nodes": 2592,
+   "incumbent": 769.2031,
+   "bound": 764.1056
+  },
+  {
+   "time_s": 213.08,
+   "event": "MIPNODE",
+   "nodes": 2613,
+   "incumbent": 769.2031,
+   "bound": 764.1125
+  },
+  {
+   "time_s": 213.08,
+   "event": "MIPNODE",
+   "nodes": 2630,
+   "incumbent": 769.2031,
+   "bound": 764.216
+  },
+  {
+   "time_s": 213.08,
+   "event": "MIPNODE",
+   "nodes": 2665,
+   "incumbent": 769.2031,
+   "bound": 764.2231
+  },
+  {
+   "time_s": 214.276,
+   "event": "MIPNODE",
+   "nodes": 2681,
+   "incumbent": 769.2031,
+   "bound": 764.2609
+  },
+  {
+   "time_s": 215.681,
+   "event": "MIPNODE",
+   "nodes": 2727,
+   "incumbent": 769.2031,
+   "bound": 764.2642
+  },
+  {
+   "time_s": 215.681,
+   "event": "MIPNODE",
+   "nodes": 2771,
+   "incumbent": 769.2031,
+   "bound": 764.2749
+  },
+  {
+   "time_s": 218.437,
+   "event": "MIPNODE",
+   "nodes": 2857,
+   "incumbent": 769.2031,
+   "bound": 764.3092
+  },
+  {
+   "time_s": 218.438,
+   "event": "MIPNODE",
+   "nodes": 2887,
+   "incumbent": 769.2031,
+   "bound": 764.3117
+  },
+  {
+   "time_s": 218.439,
+   "event": "MIPNODE",
+   "nodes": 2955,
+   "incumbent": 769.2031,
+   "bound": 764.3457
+  },
+  {
+   "time_s": 221.58,
+   "event": "MIPNODE",
+   "nodes": 3082,
+   "incumbent": 769.2031,
+   "bound": 764.4358
+  },
+  {
+   "time_s": 221.581,
+   "event": "MIPNODE",
+   "nodes": 3107,
+   "incumbent": 769.2031,
+   "bound": 764.4567
+  },
+  {
+   "time_s": 223.193,
+   "event": "MIPNODE",
+   "nodes": 3217,
+   "incumbent": 769.2031,
+   "bound": 764.4626
+  },
+  {
+   "time_s": 223.194,
+   "event": "MIPNODE",
+   "nodes": 3249,
+   "incumbent": 769.2031,
+   "bound": 764.502
+  },
+  {
+   "time_s": 224.838,
+   "event": "MIPNODE",
+   "nodes": 3315,
+   "incumbent": 769.2031,
+   "bound": 764.5112
+  },
+  {
+   "time_s": 224.839,
+   "event": "MIPNODE",
+   "nodes": 3348,
+   "incumbent": 769.2031,
+   "bound": 764.5229
+  },
+  {
+   "time_s": 224.84,
+   "event": "MIPNODE",
+   "nodes": 3371,
+   "incumbent": 769.2031,
+   "bound": 764.5495
+  },
+  {
+   "time_s": 226.582,
+   "event": "MIPNODE",
+   "nodes": 3473,
+   "incumbent": 769.2031,
+   "bound": 764.595
+  },
+  {
+   "time_s": 226.582,
+   "event": "MIPNODE",
+   "nodes": 3502,
+   "incumbent": 769.2031,
+   "bound": 764.6343
+  },
+  {
+   "time_s": 228.232,
+   "event": "MIPNODE",
+   "nodes": 3524,
+   "incumbent": 769.2031,
+   "bound": 764.637
+  },
+  {
+   "time_s": 228.233,
+   "event": "MIPNODE",
+   "nodes": 3553,
+   "incumbent": 769.2031,
+   "bound": 764.6554
+  },
+  {
+   "time_s": 228.233,
+   "event": "MIPNODE",
+   "nodes": 3589,
+   "incumbent": 769.2031,
+   "bound": 764.6709
+  },
+  {
+   "time_s": 228.233,
+   "event": "MIPNODE",
+   "nodes": 3618,
+   "incumbent": 769.2031,
+   "bound": 764.6731
+  },
+  {
+   "time_s": 229.979,
+   "event": "MIPNODE",
+   "nodes": 3740,
+   "incumbent": 769.2031,
+   "bound": 764.7068
+  },
+  {
+   "time_s": 231.688,
+   "event": "MIPNODE",
+   "nodes": 3795,
+   "incumbent": 769.2031,
+   "bound": 764.7207
+  },
+  {
+   "time_s": 231.688,
+   "event": "MIPNODE",
+   "nodes": 3814,
+   "incumbent": 769.2031,
+   "bound": 764.725
+  },
+  {
+   "time_s": 231.688,
+   "event": "MIPNODE",
+   "nodes": 3840,
+   "incumbent": 769.2031,
+   "bound": 764.732
+  },
+  {
+   "time_s": 233.426,
+   "event": "MIPNODE",
+   "nodes": 4002,
+   "incumbent": 769.2031,
+   "bound": 764.8356
+  },
+  {
+   "time_s": 235.193,
+   "event": "MIPNODE",
+   "nodes": 4105,
+   "incumbent": 769.2031,
+   "bound": 764.8466
+  },
+  {
+   "time_s": 235.193,
+   "event": "MIPNODE",
+   "nodes": 4135,
+   "incumbent": 769.2031,
+   "bound": 764.8692
+  },
+  {
+   "time_s": 236.959,
+   "event": "MIPNODE",
+   "nodes": 4180,
+   "incumbent": 769.2031,
+   "bound": 764.8772
+  },
+  {
+   "time_s": 236.96,
+   "event": "MIPNODE",
+   "nodes": 4225,
+   "incumbent": 769.2031,
+   "bound": 764.8814
+  },
+  {
+   "time_s": 236.961,
+   "event": "MIPNODE",
+   "nodes": 4332,
+   "incumbent": 769.2031,
+   "bound": 764.9131
+  },
+  {
+   "time_s": 238.713,
+   "event": "MIPNODE",
+   "nodes": 4471,
+   "incumbent": 769.2031,
+   "bound": 764.9197
+  },
+  {
+   "time_s": 238.713,
+   "event": "MIPNODE",
+   "nodes": 4505,
+   "incumbent": 769.2031,
+   "bound": 764.9527
+  },
+  {
+   "time_s": 240.688,
+   "event": "MIPNODE",
+   "nodes": 4586,
+   "incumbent": 769.2031,
+   "bound": 764.9787
+  },
+  {
+   "time_s": 240.688,
+   "event": "MIPNODE",
+   "nodes": 4662,
+   "incumbent": 769.2031,
+   "bound": 764.984
+  },
+  {
+   "time_s": 242.79,
+   "event": "MIPNODE",
+   "nodes": 4765,
+   "incumbent": 769.2031,
+   "bound": 764.9918
+  },
+  {
+   "time_s": 245.012,
+   "event": "MIPNODE",
+   "nodes": 4848,
+   "incumbent": 769.2031,
+   "bound": 765.0638
+  },
+  {
+   "time_s": 247.1,
+   "event": "MIPNODE",
+   "nodes": 5000,
+   "incumbent": 769.2031,
+   "bound": 765.0918
+  },
+  {
+   "time_s": 247.1,
+   "event": "MIPNODE",
+   "nodes": 5053,
+   "incumbent": 769.2031,
+   "bound": 765.1942
+  },
+  {
+   "time_s": 247.1,
+   "event": "MIPNODE",
+   "nodes": 5055,
+   "incumbent": 769.2031,
+   "bound": 765.2027
+  },
+  {
+   "time_s": 249.277,
+   "event": "MIPNODE",
+   "nodes": 5234,
+   "incumbent": 769.2031,
+   "bound": 765.2496
+  },
+  {
+   "time_s": 251.645,
+   "event": "MIPNODE",
+   "nodes": 5280,
+   "incumbent": 769.2031,
+   "bound": 765.2537
+  },
+  {
+   "time_s": 251.645,
+   "event": "MIPNODE",
+   "nodes": 5359,
+   "incumbent": 769.2031,
+   "bound": 765.26
+  },
+  {
+   "time_s": 251.646,
+   "event": "MIPNODE",
+   "nodes": 5408,
+   "incumbent": 769.2031,
+   "bound": 765.3298
+  },
+  {
+   "time_s": 253.905,
+   "event": "MIPNODE",
+   "nodes": 5460,
+   "incumbent": 769.2031,
+   "bound": 765.3313
+  },
+  {
+   "time_s": 253.906,
+   "event": "MIPNODE",
+   "nodes": 5639,
+   "incumbent": 769.2031,
+   "bound": 765.3803
+  },
+  {
+   "time_s": 256.431,
+   "event": "MIPNODE",
+   "nodes": 5695,
+   "incumbent": 769.2031,
+   "bound": 765.3995
+  },
+  {
+   "time_s": 256.431,
+   "event": "MIPNODE",
+   "nodes": 5723,
+   "incumbent": 769.2031,
+   "bound": 765.3999
+  },
+  {
+   "time_s": 256.431,
+   "event": "MIPNODE",
+   "nodes": 5753,
+   "incumbent": 769.2031,
+   "bound": 765.413
+  },
+  {
+   "time_s": 256.431,
+   "event": "MIPNODE",
+   "nodes": 5785,
+   "incumbent": 769.2031,
+   "bound": 765.4857
+  },
+  {
+   "time_s": 259.003,
+   "event": "MIPNODE",
+   "nodes": 6021,
+   "incumbent": 769.2031,
+   "bound": 765.5765
+  },
+  {
+   "time_s": 261.684,
+   "event": "MIPNODE",
+   "nodes": 6190,
+   "incumbent": 769.2031,
+   "bound": 765.6065
+  },
+  {
+   "time_s": 264.402,
+   "event": "MIPNODE",
+   "nodes": 6311,
+   "incumbent": 769.2031,
+   "bound": 765.6239
+  },
+  {
+   "time_s": 264.402,
+   "event": "MIPNODE",
+   "nodes": 6466,
+   "incumbent": 769.2031,
+   "bound": 765.7356
+  },
+  {
+   "time_s": 267.532,
+   "event": "MIPNODE",
+   "nodes": 6588,
+   "incumbent": 769.2031,
+   "bound": 765.7481
+  },
+  {
+   "time_s": 267.532,
+   "event": "MIPNODE",
+   "nodes": 6643,
+   "incumbent": 769.2031,
+   "bound": 765.7482
+  },
+  {
+   "time_s": 267.533,
+   "event": "MIPNODE",
+   "nodes": 6691,
+   "incumbent": 769.2031,
+   "bound": 765.7734
+  },
+  {
+   "time_s": 270.544,
+   "event": "MIPNODE",
+   "nodes": 6737,
+   "incumbent": 769.2031,
+   "bound": 765.7893
+  },
+  {
+   "time_s": 270.545,
+   "event": "MIPNODE",
+   "nodes": 6810,
+   "incumbent": 769.2031,
+   "bound": 765.7954
+  },
+  {
+   "time_s": 270.545,
+   "event": "MIPNODE",
+   "nodes": 6928,
+   "incumbent": 769.2031,
+   "bound": 765.8323
+  },
+  {
+   "time_s": 273.582,
+   "event": "MIPNODE",
+   "nodes": 6990,
+   "incumbent": 769.2031,
+   "bound": 765.8339
+  },
+  {
+   "time_s": 273.582,
+   "event": "MIPNODE",
+   "nodes": 7252,
+   "incumbent": 769.2031,
+   "bound": 765.9248
+  },
+  {
+   "time_s": 276.697,
+   "event": "MIPNODE",
+   "nodes": 7349,
+   "incumbent": 769.2031,
+   "bound": 765.9325
+  },
+  {
+   "time_s": 276.699,
+   "event": "MIPNODE",
+   "nodes": 7622,
+   "incumbent": 769.2031,
+   "bound": 766.0343
+  },
+  {
+   "time_s": 276.699,
+   "event": "MIPNODE",
+   "nodes": 7654,
+   "incumbent": 769.2031,
+   "bound": 766.0512
+  },
+  {
+   "time_s": 279.957,
+   "event": "MIPNODE",
+   "nodes": 7871,
+   "incumbent": 769.2031,
+   "bound": 766.076
+  },
+  {
+   "time_s": 279.957,
+   "event": "MIPNODE",
+   "nodes": 7952,
+   "incumbent": 769.2031,
+   "bound": 766.1579
+  },
+  {
+   "time_s": 283.467,
+   "event": "MIPNODE",
+   "nodes": 8203,
+   "incumbent": 769.2031,
+   "bound": 766.1719
+  },
+  {
+   "time_s": 283.467,
+   "event": "MIPNODE",
+   "nodes": 8261,
+   "incumbent": 769.2031,
+   "bound": 766.2354
+  },
+  {
+   "time_s": 286.945,
+   "event": "MIPNODE",
+   "nodes": 8455,
+   "incumbent": 769.2031,
+   "bound": 766.2475
+  },
+  {
+   "time_s": 286.945,
+   "event": "MIPNODE",
+   "nodes": 8561,
+   "incumbent": 769.2031,
+   "bound": 766.2702
+  },
+  {
+   "time_s": 286.946,
+   "event": "MIPNODE",
+   "nodes": 8680,
+   "incumbent": 769.2031,
+   "bound": 766.3959
+  },
+  {
+   "time_s": 290.303,
+   "event": "MIPNODE",
+   "nodes": 9032,
+   "incumbent": 769.2031,
+   "bound": 766.4032
+  },
+  {
+   "time_s": 290.304,
+   "event": "MIPNODE",
+   "nodes": 9139,
+   "incumbent": 769.2031,
+   "bound": 766.4988
+  },
+  {
+   "time_s": 293.942,
+   "event": "MIPNODE",
+   "nodes": 9381,
+   "incumbent": 769.2031,
+   "bound": 766.5055
+  },
+  {
+   "time_s": 293.943,
+   "event": "MIPNODE",
+   "nodes": 9491,
+   "incumbent": 769.2031,
+   "bound": 766.51
+  },
+  {
+   "time_s": 293.943,
+   "event": "MIPNODE",
+   "nodes": 9581,
+   "incumbent": 769.2031,
+   "bound": 766.6041
+  },
+  {
+   "time_s": 297.701,
+   "event": "MIPNODE",
+   "nodes": 9700,
+   "incumbent": 769.2031,
+   "bound": 766.6102
+  },
+  {
+   "time_s": 297.701,
+   "event": "MIPNODE",
+   "nodes": 9821,
+   "incumbent": 769.2031,
+   "bound": 766.617
+  },
+  {
+   "time_s": 297.702,
+   "event": "MIPNODE",
+   "nodes": 10056,
+   "incumbent": 769.2031,
+   "bound": 766.7399
+  },
+  {
+   "time_s": 301.466,
+   "event": "MIPNODE",
+   "nodes": 10150,
+   "incumbent": 769.2031,
+   "bound": 766.747
+  },
+  {
+   "time_s": 301.466,
+   "event": "MIPNODE",
+   "nodes": 10282,
+   "incumbent": 769.2031,
+   "bound": 766.7506
+  },
+  {
+   "time_s": 301.467,
+   "event": "MIPNODE",
+   "nodes": 10409,
+   "incumbent": 769.2031,
+   "bound": 766.7584
+  },
+  {
+   "time_s": 301.467,
+   "event": "MIPNODE",
+   "nodes": 10545,
+   "incumbent": 769.2031,
+   "bound": 766.8938
+  },
+  {
+   "time_s": 301.467,
+   "event": "MIPNODE",
+   "nodes": 10629,
+   "incumbent": 769.2031,
+   "bound": 766.9262
+  },
+  {
+   "time_s": 305.308,
+   "event": "MIPNODE",
+   "nodes": 10805,
+   "incumbent": 769.2031,
+   "bound": 766.9264
+  },
+  {
+   "time_s": 305.309,
+   "event": "MIPNODE",
+   "nodes": 10939,
+   "incumbent": 769.2031,
+   "bound": 766.9298
+  },
+  {
+   "time_s": 305.31,
+   "event": "MIPNODE",
+   "nodes": 11060,
+   "incumbent": 769.2031,
+   "bound": 767.0547
+  },
+  {
+   "time_s": 305.31,
+   "event": "MIPNODE",
+   "nodes": 11090,
+   "incumbent": 769.2031,
+   "bound": 767.0755
+  },
+  {
+   "time_s": 309.422,
+   "event": "MIPNODE",
+   "nodes": 11192,
+   "incumbent": 769.2031,
+   "bound": 767.087
+  },
+  {
+   "time_s": 309.422,
+   "event": "MIPNODE",
+   "nodes": 11238,
+   "incumbent": 769.2031,
+   "bound": 767.094
+  },
+  {
+   "time_s": 309.422,
+   "event": "MIPNODE",
+   "nodes": 11287,
+   "incumbent": 769.2031,
+   "bound": 767.0999
+  },
+  {
+   "time_s": 309.422,
+   "event": "MIPNODE",
+   "nodes": 11338,
+   "incumbent": 769.2031,
+   "bound": 767.189
+  },
+  {
+   "time_s": 313.528,
+   "event": "MIPNODE",
+   "nodes": 11556,
+   "incumbent": 769.2031,
+   "bound": 767.1951
+  },
+  {
+   "time_s": 313.529,
+   "event": "MIPNODE",
+   "nodes": 11796,
+   "incumbent": 769.2031,
+   "bound": 767.3857
+  },
+  {
+   "time_s": 313.53,
+   "event": "MIPNODE",
+   "nodes": 11912,
+   "incumbent": 769.2031,
+   "bound": 767.4349
+  },
+  {
+   "time_s": 317.49,
+   "event": "MIPNODE",
+   "nodes": 12165,
+   "incumbent": 769.2031,
+   "bound": 767.4373
+  },
+  {
+   "time_s": 317.491,
+   "event": "MIPNODE",
+   "nodes": 12340,
+   "incumbent": 769.2031,
+   "bound": 767.5293
+  },
+  {
+   "time_s": 317.491,
+   "event": "MIPNODE",
+   "nodes": 12373,
+   "incumbent": 769.2031,
+   "bound": 767.5446
+  },
+  {
+   "time_s": 317.491,
+   "event": "MIPNODE",
+   "nodes": 12381,
+   "incumbent": 769.2031,
+   "bound": 767.659
+  },
+  {
+   "time_s": 321.257,
+   "event": "MIPNODE",
+   "nodes": 12453,
+   "incumbent": 769.2031,
+   "bound": 767.6593
+  },
+  {
+   "time_s": 321.257,
+   "event": "MIPNODE",
+   "nodes": 12541,
+   "incumbent": 769.2031,
+   "bound": 767.6626
+  },
+  {
+   "time_s": 321.258,
+   "event": "MIPNODE",
+   "nodes": 12711,
+   "incumbent": 769.2031,
+   "bound": 767.6894
+  },
+  {
+   "time_s": 321.258,
+   "event": "MIPNODE",
+   "nodes": 12728,
+   "incumbent": 769.2031,
+   "bound": 767.7382
+  },
+  {
+   "time_s": 321.258,
+   "event": "MIPNODE",
+   "nodes": 12768,
+   "incumbent": 769.2031,
+   "bound": 767.9102
+  },
+  {
+   "time_s": 322.934,
+   "event": "MIPNODE",
+   "nodes": 12847,
+   "incumbent": 769.2031,
+   "bound": 767.9117
+  },
+  {
+   "time_s": 322.934,
+   "event": "MIPNODE",
+   "nodes": 12936,
+   "incumbent": 769.2031,
+   "bound": 767.9137
+  },
+  {
+   "time_s": 322.934,
+   "event": "MIPNODE",
+   "nodes": 13021,
+   "incumbent": 769.2031,
+   "bound": 767.9138
+  },
+  {
+   "time_s": 322.935,
+   "event": "MIPNODE",
+   "nodes": 13102,
+   "incumbent": 769.2031,
+   "bound": 767.9959
+  },
+  {
+   "time_s": 322.935,
+   "event": "MIPNODE",
+   "nodes": 13121,
+   "incumbent": 769.2031,
+   "bound": 768.0535
+  },
+  {
+   "time_s": 322.935,
+   "event": "MIPNODE",
+   "nodes": 13135,
+   "incumbent": 769.2031,
+   "bound": 768.2358
+  },
+  {
+   "time_s": 323.634,
+   "event": "MIPNODE",
+   "nodes": 13239,
+   "incumbent": 769.2031,
+   "bound": 768.2926
+  },
+  {
+   "time_s": 323.634,
+   "event": "MIPNODE",
+   "nodes": 13241,
+   "incumbent": 769.2031,
+   "bound": 768.2932
+  },
+  {
+   "time_s": 323.635,
+   "event": "MIPNODE",
+   "nodes": 13317,
+   "incumbent": 769.2031,
+   "bound": 768.2955
+  },
+  {
+   "time_s": 323.635,
+   "event": "MIPNODE",
+   "nodes": 13356,
+   "incumbent": 769.2031,
+   "bound": 768.6876
+  },
+  {
+   "time_s": 323.635,
+   "event": "MIPNODE",
+   "nodes": 13404,
+   "incumbent": 769.2031,
+   "bound": 768.9024
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+Set parameter Username
+Set parameter LicenseID to value 2776102
+Academic license - for non-commercial use only - expires 2027-02-06
+Set parameter TimeLimit to value 3600
+Set parameter MIPGap to value 0.0001
+Set parameter Threads to value 8
+Set parameter NodefileStart to value 0.5
+Set parameter NodefileDir to value "/tmp/gurobi_nodefiles"
+Set parameter SoftMemLimit to value 12
+Set parameter Presolve to value 2
+Set parameter Cuts to value -1
+Set parameter MIPFocus to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M1 Pro
+Thread count: 10 physical cores, 10 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  12
+NodefileStart  0.5
+Presolve  2
+Threads  8
+
+Optimize a model with 41482 rows, 87840 columns and 884774 nonzeros (Min)
+Model fingerprint: 0xfd4a0fa3
+Model has 68320 linear objective coefficients
+Variable types: 0 continuous, 87840 integer (87840 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [2e+00, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+02]
+
+Presolve removed 36424 rows and 51076 columns (presolve time = 5s)...
+Presolve removed 36424 rows and 51076 columns
+Presolve time: 7.17s
+Presolved: 5058 rows, 36764 columns, 207666 nonzeros
+Variable types: 0 continuous, 36764 integer (36764 binary)
+Found heuristic solution: objective 1458.2166931
+Root relaxation presolved: 5058 rows, 36764 columns, 207666 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    7.4008045e-01   2.200000e+01   1.740776e+10      7s
+   43185    3.8069704e+02   0.000000e+00   0.000000e+00     10s
+Concurrent spin time: 0.64s (can be avoided by choosing Method=3)
+
+Solved with primal simplex
+   43185    3.8069704e+02   0.000000e+00   0.000000e+00     10s
+
+Root relaxation: objective 3.806970e+02, 43185 iterations, 2.46 seconds (5.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  380.69704    0   69 1458.21669  380.69704  73.9%     -    9s
+H    0     0                    1171.2520906  380.69704  67.5%     -    9s
+H    0     0                     392.8255276  380.69704  3.09%     -   10s
+H    0     0                     382.9725024  380.69704  0.59%     -   10s
+H    0     0                     382.0206104  380.69704  0.35%     -   10s
+
+Cutting planes:
+  Gomory: 5
+  Clique: 17
+  MIR: 8
+  StrongCG: 8
+  Zero half: 10
+  Relax-and-lift: 1
+
+Explored 1 nodes (43230 simplex iterations) in 10.57 seconds (28.57 work units)
+Thread count was 8 (of 10 available processors)
+
+Solution count 5: 382.021 382.973 392.826 ... 1458.22
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.820206104282e+02, best bound 3.820206104282e+02, gap 0.0000%
+
+User-callback calls 3012, time in user-callback 0.01 sec
+
+[run_exact] wrote /Users/mahdikhemakhem/Library/CloudStorage/GoogleDrive-mahdi.khemakhem@enetcom.usf.tn/My Drive/CURRENT/OVRP/ovrp_heur/final_test_results/results/exact/model5/01-nC10-nD2.json

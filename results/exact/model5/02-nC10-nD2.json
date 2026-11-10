@@ -1,0 +1,92 @@
+{
+ "instance": "02-nC10-nD2",
+ "model": "model5",
+ "started_utc": "2026-11-03T12:08:52+00:00",
+ "status": "OPTIMAL",
+ "objective": 410.553517,
+ "best_bound": 410.553517,
+ "gap_pct": 0.0,
+ "gurobi_runtime_s": 5.439,
+ "process_wall_s": 6.176,
+ "process_cpu_s": 29.005,
+ "n_routes": 3,
+ "settings": {
+  "time_limit_s": 3600,
+  "mip_gap": 0.0001,
+  "node_file_start_gb": 0.5,
+  "threads": 8,
+  "soft_memory_limit_gb": 12.0,
+  "ran_alone": true
+ },
+ "log_stats": {
+  "gurobi_version": "13.0.1",
+  "rows": 45982,
+  "columns": 87840,
+  "nonzeros": 733620,
+  "continuous_vars": 0,
+  "integer_vars": 87840,
+  "binary_vars": 87840,
+  "presolved_rows": 2829,
+  "presolved_columns": 22410,
+  "presolved_nonzeros": 108928,
+  "root_relaxation": 410.5535,
+  "nodes_explored": 1,
+  "simplex_iterations": 1357,
+  "threads_used": 8
+ },
+ "routes": [
+  {
+   "depot": 0,
+   "vehicle_type": 2,
+   "customers": [
+    7,
+    3,
+    6
+   ],
+   "demand": 60.0,
+   "distance": 26.735277,
+   "cost": 126.735277
+  },
+  {
+   "depot": 0,
+   "vehicle_type": 2,
+   "customers": [
+    9,
+    4,
+    11
+   ],
+   "demand": 60.0,
+   "distance": 21.403124,
+   "cost": 121.403124
+  },
+  {
+   "depot": 1,
+   "vehicle_type": 4,
+   "customers": [
+    10,
+    2,
+    8,
+    5
+   ],
+   "demand": 80.0,
+   "distance": 35.345929,
+   "cost": 162.415115
+  }
+ ],
+ "progress": [
+  {
+   "time_s": 6.035,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 1049.9297,
+   "bound": 0.0
+  },
+  {
+   "time_s": 6.127,
+   "event": "NEW_SOLUTION",
+   "nodes": 0,
+   "incumbent": 410.5535,
+   "bound": 410.5535
+  }
+ ]
+}

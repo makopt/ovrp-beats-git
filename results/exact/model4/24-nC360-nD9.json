@@ -1,0 +1,35 @@
+{
+ "instance": "24-nC360-nD9",
+ "model": "model4",
+ "started_utc": "2026-11-03T18:55:46+00:00",
+ "status": "MEM_LIMIT",
+ "objective": null,
+ "best_bound": null,
+ "gap_pct": null,
+ "gurobi_runtime_s": 19.263,
+ "process_wall_s": 162.555,
+ "process_cpu_s": 158.264,
+ "n_routes": 0,
+ "settings": {
+  "time_limit_s": 3600,
+  "mip_gap": 0.0001,
+  "node_file_start_gb": 0.5,
+  "threads": 4,
+  "soft_memory_limit_gb": 6.5,
+  "ran_alone": false
+ },
+ "log_stats": {
+  "gurobi_version": "13.0.1",
+  "rows": 8663267,
+  "columns": 6824655,
+  "nonzeros": 127004265,
+  "continuous_vars": 680805,
+  "integer_vars": 6143850,
+  "binary_vars": 6143850,
+  "nodes_explored": 0,
+  "simplex_iterations": 0,
+  "threads_used": 1
+ },
+ "routes": [],
+ "progress": []
+}

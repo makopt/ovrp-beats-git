@@ -1,0 +1,88 @@
+{
+ "description": "Final computational study for the MDFSMOVRP Tabu Search with elastic vehicle moves and learned partition seeding. Instances 01-24 (the toy instance 00 is excluded).",
+ "exact": {
+  "models": [
+   "model4",
+   "model5"
+  ],
+  "model5_instances": "small",
+  "model4_instances": "all",
+  "time_limit_s": 3600,
+  "mip_gap": 0.0001,
+  "threads_per_solve": 4,
+  "concurrent_solves": 2,
+  "soft_memory_limit_gb": {
+   "model4": 6.5,
+   "model5": 12.0
+  },
+  "node_file_start_gb": 0.5,
+  "node_file_dir": "/tmp/gurobi_nodefiles",
+  "heavy_instances_min_customers": 160,
+  "note": "Model 5 is run on 01-10 only: in the previous campaign it exhausted memory on every instance with 50 or more customers. Model 5 solves run alone (no concurrent solve) with 8 threads and a 12 GB soft memory limit: on 30 customers it has 1.32 million binary variables. Model 4 runs two solves at a time with 6.5 GB each. Heavy instances (>= 160 customers) never run at the same time as each other.",
+  "exclusive_models": [
+   "model5"
+  ],
+  "threads_exclusive": 8
+ },
+ "partition_model": {
+  "training_instances": "small",
+  "label_source": "best exact solution (Model 4 or Model 5) of each training instance",
+  "self_imitation_labels": false,
+  "classifier": "sklearn GradientBoostingClassifier(n_estimators=100, max_depth=3, learning_rate=0.1, random_state=42)",
+  "note": "Training only on exact solutions of 01-10 keeps instances 11-24, where the learned opening is used, out of the training set."
+ },
+ "tabu": {
+  "base_parameters": "config/tabu_parameters.json",
+  "seeds": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ],
+  "workers": 8,
+  "threads_per_worker": 1,
+  "configurations": {
+   "TS-ML": {
+    "label": "Proposed: elastic moves on, learned opening on instances >= 50 customers",
+    "instances": "all",
+    "elastic_vehicle_moves": true,
+    "init_strategy": "auto"
+   },
+   "TS-ML-noElastic": {
+    "label": "Ablation: elastic moves off",
+    "instances": "all",
+    "elastic_vehicle_moves": false,
+    "init_strategy": "auto"
+   },
+   "TS-noML": {
+    "label": "Ablation: savings opening only (no learned partition)",
+    "instances": "large",
+    "elastic_vehicle_moves": true,
+    "init_strategy": "savings"
+   },
+   "TS-noML-noElastic": {
+    "label": "Ablation: savings opening only, elastic moves off",
+    "instances": "large",
+    "elastic_vehicle_moves": false,
+    "init_strategy": "savings"
+   }
+  },
+  "note": "On instances 01-10 the learned partition is never used, so TS-noML equals TS-ML there and is not re-run."
+ },
+ "convergence_recording": {
+  "per_iteration": [
+   "iteration",
+   "best_cost",
+   "current_cost",
+   "elapsed_s"
+  ],
+  "per_opening": true,
+  "decimals": 4
+ }
+}

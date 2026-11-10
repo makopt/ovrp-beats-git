@@ -1,0 +1,211 @@
+{
+ "g009-nC96-nD2": {
+  "source": "generated",
+  "layout": "lattice",
+  "group": "g009-nC96-nD2",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0104,
+  "q_orig": 60,
+  "ring_spacing": 12,
+  "rings": 6,
+  "depot_grid": 110,
+  "origin": [
+   7,
+   9
+  ]
+ },
+ "g018-nC144-nD3": {
+  "source": "generated",
+  "layout": "lattice",
+  "group": "g018-nC144-nD3",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0069,
+  "q_orig": 70,
+  "ring_spacing": 10,
+  "rings": 6,
+  "depot_grid": 130,
+  "origin": [
+   9,
+   5
+  ]
+ },
+ "g019-nC192-nD4": {
+  "source": "generated",
+  "layout": "lattice",
+  "group": "g019-nC192-nD4",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 65,
+  "ring_spacing": 10,
+  "rings": 6,
+  "depot_grid": 110,
+  "origin": [
+   2,
+   5
+  ]
+ },
+ "g013-nC240-nD6": {
+  "source": "generated",
+  "layout": "lattice",
+  "group": "g013-nC240-nD6",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 120,
+  "ring_spacing": 12,
+  "rings": 5,
+  "depot_grid": 130,
+  "origin": [
+   9,
+   5
+  ]
+ },
+ "g024-nC288-nD9": {
+  "source": "generated",
+  "layout": "lattice",
+  "group": "g024-nC288-nD9",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 170,
+  "ring_spacing": 12,
+  "rings": 4,
+  "depot_grid": 130,
+  "origin": [
+   4,
+   8
+  ]
+ },
+ "g027-nC50-nD2": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g027-nC50-nD2",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.02,
+  "q_orig": 70,
+  "side": 60,
+  "constant_demand": false
+ },
+ "g032-nC67-nD2": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g032-nC67-nD2",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0149,
+  "q_orig": 135,
+  "side": 70,
+  "constant_demand": false
+ },
+ "g036-nC81-nD6": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g036-nC81-nD6",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.037,
+  "q_orig": 250,
+  "side": 80,
+  "constant_demand": false
+ },
+ "cpr02-nC96-nD4": {
+  "source": "Cordeau MDVRP pr02",
+  "layout": "random",
+  "group": "pr02",
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 195.0,
+  "D_orig": 480.0
+ },
+ "g045-nC111-nD5": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g045-nC111-nD5",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.027,
+  "q_orig": 260,
+  "side": 70,
+  "constant_demand": false
+ },
+ "g050-nC128-nD5": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g050-nC128-nD5",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0312,
+  "q_orig": 305,
+  "side": 60,
+  "constant_demand": false
+ },
+ "cpr03-nC144-nD4": {
+  "source": "Cordeau MDVRP pr03",
+  "layout": "random",
+  "group": "pr03",
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 190.0,
+  "D_orig": 460.0
+ },
+ "g058-nC155-nD3": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g058-nC155-nD3",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0452,
+  "q_orig": 230,
+  "side": 70,
+  "constant_demand": true
+ },
+ "g063-nC172-nD3": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g063-nC172-nD3",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0233,
+  "q_orig": 575,
+  "side": 60,
+  "constant_demand": false
+ },
+ "g068-nC189-nD3": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g068-nC189-nD3",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0317,
+  "q_orig": 295,
+  "side": 60,
+  "constant_demand": false
+ },
+ "g072-nC203-nD2": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g072-nC203-nD2",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0246,
+  "q_orig": 570,
+  "side": 70,
+  "constant_demand": false
+ },
+ "cpr09-nC216-nD6": {
+  "source": "Cordeau MDVRP pr09",
+  "layout": "random",
+  "group": "pr09",
+  "overlap_with_benchmark": 0.0,
+  "q_orig": 180.0,
+  "D_orig": 450.0
+ },
+ "g081-nC233-nD6": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g081-nC233-nD6",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0129,
+  "q_orig": 385,
+  "side": 80,
+  "constant_demand": false
+ },
+ "g085-nC247-nD5": {
+  "source": "generated",
+  "layout": "random",
+  "group": "g085-nC247-nD5",
+  "seed": 2026,
+  "overlap_with_benchmark": 0.0243,
+  "q_orig": 480,
+  "side": 80,
+  "constant_demand": false
+ }
+}

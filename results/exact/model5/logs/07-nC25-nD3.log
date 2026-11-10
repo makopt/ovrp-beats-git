@@ -1,0 +1,76 @@
+Set parameter Username
+Set parameter LicenseID to value 2776102
+Academic license - for non-commercial use only - expires 2027-02-06
+Set parameter TimeLimit to value 3600
+Set parameter MIPGap to value 0.0001
+Set parameter Threads to value 8
+Set parameter NodefileStart to value 0.5
+Set parameter NodefileDir to value "/tmp/gurobi_nodefiles"
+Set parameter SoftMemLimit to value 12
+Set parameter Presolve to value 2
+Set parameter Cuts to value -1
+Set parameter MIPFocus to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M1 Pro
+Thread count: 10 physical cores, 10 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  12
+NodefileStart  0.5
+Presolve  2
+Threads  8
+
+Optimize a model with 430727 rows, 1187760 columns and 23813760 nonzeros (Min)
+Model fingerprint: 0x9fee235c
+Model has 1031715 linear objective coefficients
+Variable types: 0 continuous, 1187760 integer (1187760 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [2e+00, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 5e+02]
+
+Presolve removed 390885 rows and 390510 columns
+Presolve time: 2.12s
+Presolved: 39842 rows, 797250 columns, 19937250 nonzeros
+Variable types: 0 continuous, 797250 integer (797250 binary)
+Found heuristic solution: objective 2721.4367660
+Performing another presolve...
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 195000 columns (presolve time = 10s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 15s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 20s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 25s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 30s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 35s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 40s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 45s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 50s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 55s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 60s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 65s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 70s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 75s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 80s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 85s)...
+Presolve removed 376 rows and 195000 columns (presolve time = 90s)...
+Presolve removed 401 rows and 195000 columns (presolve time = 95s)...
+Presolve removed 401 rows and 195000 columns (presolve time = 100s)...
+Presolve removed 401 rows and 195000 columns (presolve time = 108s)...
+Presolve removed 401 rows and 195000 columns (presolve time = 241s)...
+Presolve removed 401 rows and 195000 columns
+Presolve time: 241.27s
+
+Explored 1 nodes (0 simplex iterations) in 253.20 seconds (553.07 work units)
+Thread count was 8 (of 10 available processors)
+
+Solution count 1: 2721.44 
+
+Memory limit reached
+Best objective 2.721436765967e+03, best bound 0.000000000000e+00, gap 100.0000%
+
+User-callback calls 857, time in user-callback 0.00 sec
+
+[run_exact] wrote /Users/mahdikhemakhem/Library/CloudStorage/GoogleDrive-mahdi.khemakhem@enetcom.usf.tn/My Drive/CURRENT/OVRP/ovrp_heur/final_test_results/results/exact/model5/07-nC25-nD3.json

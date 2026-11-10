@@ -1,0 +1,47 @@
+Set parameter Username
+Set parameter LicenseID to value 2776102
+Academic license - for non-commercial use only - expires 2027-02-06
+Set parameter TimeLimit to value 3600
+Set parameter MIPGap to value 0.0001
+Set parameter Threads to value 4
+Set parameter NodefileStart to value 0.5
+Set parameter NodefileDir to value "/tmp/gurobi_nodefiles"
+Set parameter SoftMemLimit to value 6.5
+Set parameter Presolve to value 2
+Set parameter Cuts to value -1
+Set parameter MIPFocus to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M1 Pro
+Thread count: 10 physical cores, 10 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  6.5
+NodefileStart  0.5
+Presolve  2
+Threads  4
+
+Optimize a model with 8663267 rows, 6824655 columns and 127004265 nonzeros (Min)
+Model fingerprint: 0x910788ae
+Model has 5964840 linear objective coefficients
+Variable types: 680805 continuous, 6143850 integer (6143850 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [8e+00, 6e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+03]
+
+Presolve time: 4.88s
+
+Explored 0 nodes (0 simplex iterations) in 19.26 seconds (18.91 work units)
+Thread count was 1 (of 10 available processors)
+
+Solution count 0
+
+Memory limit reached
+Best objective -, best bound -, gap -
+
+User-callback calls 7253, time in user-callback 0.02 sec
+
+[run_exact] wrote /Users/mahdikhemakhem/Library/CloudStorage/GoogleDrive-mahdi.khemakhem@enetcom.usf.tn/My Drive/CURRENT/OVRP/ovrp_heur/final_test_results/results/exact/model4/24-nC360-nD9.json

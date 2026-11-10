@@ -1,0 +1,89 @@
+Set parameter Username
+Set parameter LicenseID to value 2776102
+Academic license - for non-commercial use only - expires 2027-02-06
+Set parameter TimeLimit to value 3600
+Set parameter MIPGap to value 0.0001
+Set parameter Threads to value 4
+Set parameter NodefileStart to value 0.5
+Set parameter NodefileDir to value "/tmp/gurobi_nodefiles"
+Set parameter SoftMemLimit to value 6.5
+Set parameter Presolve to value 2
+Set parameter Cuts to value -1
+Set parameter MIPFocus to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M1 Pro
+Thread count: 10 physical cores, 10 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  6.5
+NodefileStart  0.5
+Presolve  2
+Threads  4
+
+Optimize a model with 3252 rows, 2280 columns and 19610 nonzeros (Min)
+Model fingerprint: 0x1fa93a35
+Model has 1120 linear objective coefficients
+Variable types: 720 continuous, 1560 integer (1560 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [2e+00, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+02]
+
+Presolve removed 1306 rows and 616 columns
+Presolve time: 0.28s
+Presolved: 1946 rows, 1664 columns, 20110 nonzeros
+Variable types: 494 continuous, 1170 integer (1170 binary)
+Found heuristic solution: objective 1347.6253279
+Found heuristic solution: objective 994.6067369
+Found heuristic solution: objective 982.8606136
+Found heuristic solution: objective 931.8067556
+Root relaxation presolve removed 35 rows and 0 columns
+Root relaxation presolved: 1911 rows, 1664 columns, 18713 nonzeros
+
+
+Root relaxation: objective 3.741387e+02, 2233 iterations, 0.11 seconds (0.22 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  374.13866    0   93  931.80676  374.13866  59.8%     -    0s
+H    0     0                     473.6177800  374.13866  21.0%     -    0s
+H    0     0                     472.2067972  374.13866  20.8%     -    0s
+H    0     0                     465.6805503  374.13866  19.7%     -    0s
+H    0     0                     458.1943462  374.13866  18.3%     -    0s
+H    0     0                     457.8217000  374.13866  18.3%     -    0s
+H    0     0                     449.3088375  374.13866  16.7%     -    0s
+H    0     0                     382.0206104  374.13866  2.06%     -    0s
+     0     0  375.19939    0   81  382.02061  375.19939  1.79%     -    0s
+     0     0  375.19939    0   88  382.02061  375.19939  1.79%     -    0s
+     0     0  375.70101    0  122  382.02061  375.70101  1.65%     -    0s
+     0     0  375.72582    0  127  382.02061  375.72582  1.65%     -    0s
+     0     0  375.74629    0  162  382.02061  375.74629  1.64%     -    0s
+     0     0  375.74960    0  117  382.02061  375.74960  1.64%     -    0s
+     0     0          -    0       382.02061  382.02061  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 2
+  Implied bound: 4
+  MIR: 4
+  Flow cover: 4
+  GUB cover: 1
+  RLT: 7
+  Relax-and-lift: 4
+  BQP: 1
+
+Explored 1 nodes (3691 simplex iterations) in 0.96 seconds (1.28 work units)
+Thread count was 4 (of 10 available processors)
+
+Solution count 10: 382.021 449.309 457.822 ... 994.607
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.820206104282e+02, best bound 3.820206057879e+02, gap 0.0000%
+
+User-callback calls 901, time in user-callback 0.00 sec
+
+[run_exact] wrote /Users/mahdikhemakhem/Library/CloudStorage/GoogleDrive-mahdi.khemakhem@enetcom.usf.tn/My Drive/CURRENT/OVRP/ovrp_heur/final_test_results/results/exact/model4/01-nC10-nD2.json

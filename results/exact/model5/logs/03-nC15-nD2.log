@@ -1,0 +1,108 @@
+Set parameter Username
+Set parameter LicenseID to value 2776102
+Academic license - for non-commercial use only - expires 2027-02-06
+Set parameter TimeLimit to value 3600
+Set parameter MIPGap to value 0.0001
+Set parameter Threads to value 8
+Set parameter NodefileStart to value 0.5
+Set parameter NodefileDir to value "/tmp/gurobi_nodefiles"
+Set parameter SoftMemLimit to value 12
+Set parameter Presolve to value 2
+Set parameter Cuts to value -1
+Set parameter MIPFocus to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (mac64[arm] - Darwin 25.6.0 25G83)
+
+CPU model: Apple M1 Pro
+Thread count: 10 physical cores, 10 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  12
+NodefileStart  0.5
+Presolve  2
+Threads  8
+
+Optimize a model with 83497 rows, 176290 columns and 1831810 nonzeros (Min)
+Model fingerprint: 0x57608ca0
+Model has 147620 linear objective coefficients
+Variable types: 0 continuous, 176290 integer (176290 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [3e+00, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+02]
+
+Presolve removed 78418 rows and 122215 columns
+Presolve time: 0.70s
+Presolved: 5079 rows, 54075 columns, 278565 nonzeros
+Variable types: 0 continuous, 54075 integer (54075 binary)
+Found heuristic solution: objective 1944.9265346
+Performing another presolve...
+Presolve removed 240 rows and 5310 columns
+Presolve time: 4.84s
+Root relaxation presolved: 4839 rows, 48765 columns, 267677 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    1.3502703e+03   0.000000e+00   1.580359e+06      6s
+    7511    6.1090719e+02   0.000000e+00   0.000000e+00      6s
+Concurrent spin time: 0.00s
+
+Solved with primal simplex
+    7511    6.1090719e+02   0.000000e+00   0.000000e+00      6s
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root crossover log...
+
+       4 PPushes remaining with PInf 0.0000000e+00                 6s
+       0 PPushes remaining with PInf 0.0000000e+00                 6s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 1.4921397e-13      6s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    7518    6.1090719e+02   0.000000e+00   0.000000e+00      6s
+Crossover time: 0.01 seconds (0.01 work units)
+    7518    6.1090719e+02   0.000000e+00   0.000000e+00      6s
+
+Root relaxation: objective 6.109072e+02, 7518 iterations, 0.25 seconds (0.53 work units)
+Total elapsed time = 5.96s (DegenMoves)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  610.90719    0   41 1944.92653  610.90719  68.6%     -    6s
+H    0     0                    1373.1034094  610.90719  55.5%     -    6s
+H    0     0                     750.5318191  610.90719  18.6%     -    6s
+H    0     0                     749.2934625  610.90719  18.5%     -    6s
+H    0     0                     738.8655093  610.90719  17.3%     -    6s
+H    0     0                     735.2171084  610.90719  16.9%     -    6s
+H    0     0                     704.2157398  610.90719  13.2%     -    6s
+H    0     0                     646.1979647  610.90719  5.46%     -    6s
+H    0     0                     623.3638368  610.90719  2.00%     -    6s
+H    0     0                     616.2713353  610.90719  0.87%     -    6s
+     0     0  613.31386    0   20  616.27134  613.31386  0.48%     -    6s
+
+Cutting planes:
+  MIR: 4
+  Zero half: 7
+
+Explored 1 nodes (7633 simplex iterations) in 6.65 seconds (17.96 work units)
+Thread count was 8 (of 10 available processors)
+
+Solution count 10: 616.271 623.364 646.198 ... 1944.93
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.162713352894e+02, best bound 6.162713352894e+02, gap 0.0000%
+
+User-callback calls 895, time in user-callback 0.00 sec
+
+[run_exact] wrote /Users/mahdikhemakhem/Library/CloudStorage/GoogleDrive-mahdi.khemakhem@enetcom.usf.tn/My Drive/CURRENT/OVRP/ovrp_heur/final_test_results/results/exact/model5/03-nC15-nD2.json

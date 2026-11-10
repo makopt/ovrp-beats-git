@@ -1,0 +1,13 @@
+{
+  "operator_profile": "structural_v1",
+  "tabu_tenure": 30,
+  "num_neighbors": 100,
+  "diversification_frequency": 30,
+  "ruin_fraction": 0.35,
+  "aspiration_factor": 0.02,
+  "max_iter_no_improve": 500,
+  "max_iterations": 1500,
+  "random_seed": 42,
+  "adaptive_operators": false,
+  "elastic_vehicle_moves": true
+}

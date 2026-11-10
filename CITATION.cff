@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, these instances or these results, please cite them as below."
+title: "BEATS: code, instances and results for the multi-depot fleet size and mix open vehicle routing problem"
+authors:
+  - family-names: Lahyani
+    given-names: Rahma
+    orcid: "https://orcid.org/0000-0001-5593-9435"
+    affiliation: "Alfaisal University"
+  - family-names: Khemakhem
+    given-names: Mahdi
+    orcid: "https://orcid.org/0000-0001-5603-1947"
+    affiliation: "Prince Sattam bin Abdulaziz University"
+repository-code: "https://github.com/makopt/ovrp-beats-git"
+license: MIT
+keywords:
+  - open vehicle routing
+  - multiple depots
+  - fleet size and mix
+  - tabu search
+  - multi-armed bandit
+  - set partitioning

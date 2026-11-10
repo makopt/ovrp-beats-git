@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Variant & Mean gap (\%) & Time (s)\\
+\midrule
+Lists + elastic + budget & 3.57 & 73.1\\
++ set partitioning & 2.82 & 70.0\\
++ bandit & 2.42 & 104.4\\
++ random choice (control) & 3.18 & 73.8\\
++ bandit + set partitioning (BEATS) & 1.57 & 104.9\\
+\midrule
+Comparison & $\Delta$ & Holm $p$, better\\
+\midrule
+set partitioning vs Lists + elastic + budget & -0.75 & $<$0.001, 60/60\\
+bandit vs Lists + elastic + budget & -1.15 & $<$0.001, 50/60\\
+random choice (control) vs Lists + elastic + budget & -0.38 & $<$0.001, 42/60\\
+bandit vs random choice (control) & -0.77 & $<$0.001, 41/60\\
+bandit + set partitioning (BEATS) vs bandit & -0.85 & $<$0.001, 60/60\\
+\bottomrule
+\end{tabular}

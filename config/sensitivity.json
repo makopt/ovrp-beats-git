@@ -1,0 +1,62 @@
+{
+  "description": "Sensitivity of TS-ML to the depot partition used by its learned openings, on instances 11-24 with seeds 42-51 (scripts/run_sensitivity.py). Each variant changes one element of TS-ML (results/runs/ts_ml_study/TS-ML). Variants that start from the best known partition were also run during the study; they are not part of the paper and are not included.",
+  "variants": {
+    "S-nearest": {
+      "label": "Learned openings built from the nearest-depot partition",
+      "partition": {
+        "source": "nearest"
+      }
+    },
+    "S-nearest-noElastic": {
+      "label": "Nearest-depot partition, elastic moves off",
+      "partition": {
+        "source": "nearest"
+      },
+      "elastic_vehicle_moves": false
+    },
+    "S-logreg": {
+      "label": "Logistic regression instead of gradient boosting",
+      "partition": {
+        "source": "model",
+        "classifier": "logistic_regression"
+      }
+    },
+    "S-forest": {
+      "label": "Random forest instead of gradient boosting",
+      "partition": {
+        "source": "model",
+        "classifier": "random_forest"
+      }
+    },
+    "S-pen-high": {
+      "label": "Depot-mismatch penalties 1.0 and 0.5 instead of 0.5 and 0.1",
+      "partition": {
+        "source": "model"
+      },
+      "penalties": {
+        "assignment_penalty_strong": 1.0,
+        "assignment_penalty_weak": 0.5
+      }
+    },
+    "S-pen-low": {
+      "label": "Depot-mismatch penalties 0.1 and 0.02 instead of 0.5 and 0.1",
+      "partition": {
+        "source": "model"
+      },
+      "penalties": {
+        "assignment_penalty_strong": 0.1,
+        "assignment_penalty_weak": 0.02
+      }
+    },
+    "S-pen-zero": {
+      "label": "No depot-mismatch penalty: the partition only sets the routes per depot",
+      "partition": {
+        "source": "model"
+      },
+      "penalties": {
+        "assignment_penalty_strong": 0.0,
+        "assignment_penalty_weak": 0.0
+      }
+    }
+  }
+}
